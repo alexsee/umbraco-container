@@ -17,8 +17,8 @@
         <PackageReference Include="Umbraco.Cms" Version="17.5.3" />
         <PackageReference Include="Umbraco.Cms.Persistence.Sqlite" Version="17.5.3" />
         <PackageReference Include="Umbraco.Cms.DevelopmentMode.Backoffice" Version="17.4.2" />
-        <PackageReference Include="uSync" Version="17.3.5" />
-        <PackageReference Include="uSync.Complete" Version="17.3.10" />
+        <PackageReference Include="uSync" Version="18.3.4" />
+        <PackageReference Include="uSync.Complete" Version="18.5.0" />
         <PackageReference Include="Skybrud.Umbraco.Redirects" Version="17.0.5" />
     </ItemGroup>
 
